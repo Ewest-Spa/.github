@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Ewest-Spa/ewest/main/logo.png" alt="Ewest SpA" width="96" />
+  <img src="profile/assets/logo.png" alt="Ewest SpA" width="96" />
 
   # Ewest SpA
 
